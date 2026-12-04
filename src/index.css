@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy-primary: #0f1e3d;
+    --navy-secondary: #1e3a5f;
+    --tricolor-saffron: #ea7c1d;
+    --tricolor-green: #138808;
+    --tricolor-ashoka: #000080;
+  }
+
+  html {
+    font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.tricolor-bar {
+  background: linear-gradient(
+    90deg,
+    #f2851d 0%,
+    #f2851d 33.33%,
+    #e2e8f0 33.33%,
+    #e2e8f0 66.66%,
+    #138808 66.66%,
+    #138808 100%
+  );
+}
